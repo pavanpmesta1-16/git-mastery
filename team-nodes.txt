@@ -1,1 +1,2 @@
-Project status: Completed by Developer A
+
+Project status: Completed by Developer A and B
