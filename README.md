@@ -1,18 +1,3 @@
-# My Git Mastery Journey
+## Practical 7
 
-I am learning Git and GitHub practically.
-
-## Skills
-
-- Git init
-- Git add
-- Git commit
-- Git push
-- Git pull
-
-Learning Git step by step!
-
-## Remote Changes
-
-This change was made directly on GitHub.
-I will download it using git pull.
+Learning Git Fetch and Remote Tracking Branches.
