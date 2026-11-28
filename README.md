@@ -11,3 +11,8 @@ I am learning Git and GitHub practically.
 - Git pull
 
 Learning Git step by step!
+
+## Remote Changes
+
+This change was made directly on GitHub.
+I will download it using git pull.
